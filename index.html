@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Doodle Jump</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    html, body {
+      margin: 0;
+      padding: 0;
+      overflow: hidden;
+    }
+
+    #game {
+      width: 100vw;
+      height: 100vh;
+      background: url('textures/bg.png') no-repeat center center fixed;
+      background-size: cover;
+      position: relative;
+    }
+
+    #doodler {
+      position: absolute;
+      width: 60px;
+      height: 60px;
+      background: url('textures/character.png') no-repeat center center;
+      background-size: contain;
+    }
+
+    .control-buttons {
+      position: absolute;
+      bottom: 20px;
+      width: 100%;
+      text-align: center;
+      z-index: 10;
+    }
+
+    .control-buttons button {
+      font-size: 24px;
+      margin: 0 10px;
+      padding: 10px 20px;
+      border-radius: 10px;
+      border: none;
+      background-color: rgba(255, 255, 255, 0.8);
+    }
+
+    .control-buttons button:active {
+      background-color: rgba(200, 200, 200, 0.9);
+    }
+  </style>
+</head>
+<body>
+  <div id="game">
+    <div id="doodler"></div>
+    <div class="control-buttons">
+      <button onclick="moveLeft()">←</button>
+      <button onclick="shoot()">🔫</button>
+      <button onclick="moveRight()">→</button>
+    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
